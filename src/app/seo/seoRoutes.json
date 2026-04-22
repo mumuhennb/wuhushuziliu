@@ -1,0 +1,47 @@
+[
+  {
+    "path": "/",
+    "title": "芜湖数字流网络科技有限公司 - 网站建设、小程序开发、系统定制",
+    "description": "芜湖数字流网络科技有限公司专注网站建设、小程序开发、APP与管理系统定制、企业数字化与智能化升级，提供从需求梳理到上线运维的一站式服务。",
+    "keywords": "芜湖数字流,芜湖网站建设,小程序开发,APP开发,系统定制,企业数字化,智能化升级,软件开发,芜湖数字流官网",
+    "image": "/regional-digital-transformation.jpg",
+    "changefreq": "weekly",
+    "priority": "1.0"
+  },
+  {
+    "path": "/products",
+    "title": "产品服务 - 芜湖数字流网络科技有限公司",
+    "description": "查看芜湖数字流产品服务与项目案例，覆盖智慧食堂、智慧社区、政务考核系统、MES智能制造等多行业数字化应用。",
+    "keywords": "芜湖数字流,芜湖网站建设,小程序开发,APP开发,系统定制,企业数字化,智能化升级,软件开发,产品服务,项目案例,智慧食堂,智慧社区,MES",
+    "image": "/smart-canteen-banner.jpg",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  {
+    "path": "/solutions",
+    "title": "解决方案 - 芜湖数字流网络科技有限公司",
+    "description": "芜湖数字流提供政务、制造、教育、医疗、零售等行业数字化解决方案，帮助企业与组织提升效率、降低运营成本。",
+    "keywords": "芜湖数字流,芜湖网站建设,小程序开发,APP开发,系统定制,企业数字化,智能化升级,软件开发,行业解决方案,数字化解决方案,智能化改造",
+    "image": "/meszhinengzhizao3.png",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  {
+    "path": "/about",
+    "title": "关于我们 - 芜湖数字流网络科技有限公司",
+    "description": "了解芜湖数字流网络科技有限公司的发展历程、核心价值观与合作伙伴，专注区域企业数字化与智能化升级实践。",
+    "keywords": "芜湖数字流,芜湖网站建设,小程序开发,APP开发,系统定制,企业数字化,智能化升级,软件开发,关于我们,芜湖科技公司",
+    "image": "/chuangshiren.jpg",
+    "changefreq": "monthly",
+    "priority": "0.8"
+  },
+  {
+    "path": "/contact",
+    "title": "联系我们 - 芜湖数字流网络科技有限公司",
+    "description": "联系芜湖数字流网络科技有限公司，获取网站建设、小程序开发、系统定制与企业数字化升级咨询服务。",
+    "keywords": "芜湖数字流,芜湖网站建设,小程序开发,APP开发,系统定制,企业数字化,智能化升级,软件开发,联系方式,项目咨询,技术服务",
+    "image": "/shuziliulogo.png",
+    "changefreq": "monthly",
+    "priority": "0.8"
+  }
+]

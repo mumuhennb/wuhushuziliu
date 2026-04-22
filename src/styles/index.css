@@ -1,0 +1,80 @@
+@import './tailwind.css';
+@import './fonts.css';
+@import './theme.css';
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Selection color */
+::selection {
+  background-color: rgba(59, 130, 246, 0.3);
+  color: inherit;
+}
+
+/* Prevent horizontal scroll */
+body {
+  overflow-x: hidden;
+}
+
+.partner-marquee-mask {
+  overflow: hidden;
+  position: relative;
+}
+
+.partner-marquee-track {
+  display: flex;
+  gap: 1rem;
+  width: max-content;
+  animation: partner-marquee 28s linear infinite;
+}
+
+.partner-marquee-mask:hover .partner-marquee-track {
+  animation-play-state: paused;
+}
+
+.partner-marquee-card {
+  flex: 0 0 auto;
+  min-width: 220px;
+}
+
+@keyframes partner-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-50% - 0.5rem));
+  }
+}
+
+@media (max-width: 640px) {
+  .partner-marquee-card {
+    min-width: 185px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .partner-marquee-track {
+    animation: none;
+  }
+}
